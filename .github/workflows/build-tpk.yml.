@@ -1,0 +1,23 @@
+
+name: Build Nuviofy Samsung TPK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Build Tizen 6 package
+        run: |
+          NV_TPK_PACOTES=NuvioTpk60 bash tools/tpk.sh
+
+      - name: Upload TPK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Nuviofy-Tizen6-TPK
+          path: build/tpk/*.tpk
+          if-no-files-found: error
