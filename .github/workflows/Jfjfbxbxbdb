@@ -3,7 +3,7 @@
        porque de cada uma em tizen-tpk-spike/dotnet): o GLWindow mudou de
        assinatura na API9 e de nome na API11. -->
   <PropertyGroup>
-    <OutputType>Exe</OutputType>
+    <OutputType>Exe</OutputType
     <TargetFramework>tizen80</TargetFramework>
     <RootNamespace>NuvioTpk</RootNamespace>
     <AssemblyName>NuvioTpk60</AssemblyName>
